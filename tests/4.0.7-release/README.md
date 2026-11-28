@@ -32,3 +32,17 @@ EPIC10 Möckern keeps the Tower at 5,7 and EPIC22 Wavre keeps Hobe: both were al
 2. File > New Game > GB04 Talavera: the British unit at 13,1 is Light Infantry.
 3. Player Aids: the 2026 Army Reference Cards, Combat Tables and Terrain charts (4.0.7 charts, #32).
 4. Player Aids > Combat Tables: Note 5 reads "Rifle Light, Grenzer, Cossack, and militia type units do not hit on sabers in melee except vs a lone leader." in two lines, with Note 4 above and Note 6 below unchanged (#48).
+
+## Rebuild (a09 to a11): Battle Notes set-ups, GG03 note, combined chart
+| Item | Change |
+|---|---|
+| GB07 Salamanca (GBSalamanca) | British Center command 4, tactician 5 (were 3, 4) |
+| GB09 Orthez (GBOrthez) | gVBtarget 17 (was 18); French command 4 (was 6); Napoleon option off |
+| GB04 Talavera (GBTalavera) | gVBtarget 17 (was 16) |
+| GB08 Möckern (GBMockern) | Mother Russia Left 2, Center and Right none (were 6, 2, none); Iron Will Left none, Center and Right 2 (were 2 each) |
+| GG03 Waterloo (GG03-EPIC-Waterloo) | "The Prussians can retreat toward the right of the map if they want." removed from both notes blocks (#21) |
+| Terrain charts | HillLoSPA.jpg and FieldWorksPA.jpg replaced by FieldWorksLoSPA.jpg (1274 x 1650, US Letter at 150 dpi); one tab "Field Works & Line of Sight Illustrations" |
+
+Checked headless (Vassal 3.7.30, module built from the rebuilt `dist/`): the module loads as 4.0.7; the five saves load; the global properties read as above (Salamanca centre 4/5, Orthez 17 banners / 4 cards / Napoleon false, Talavera 17, Möckern MR Left 2 and IW Left none). The only chat message is the existing Bad Data line for the "Set Name for side" key.
+
+By hand: Charts > Reference Sheet > Terrain shows page 1, page 2 and Field Works & Line of Sight Illustrations (the old two diagram tabs are gone); new GB08 Möckern game gives the Allied Left 2 Mother Russia dice.

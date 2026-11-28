@@ -72,7 +72,10 @@
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a06 #36 Leaders of Honor tab moved from the top row to Special &gt; Unofficial &gt; Leaders of Honor (six nation panels unchanged)"/>
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a07 Set-ups checked against GMT's scans, hex by hex (new games only; games in progress keep what they have): EPIC02 Vimeiro British Line Infantry added at 19,2; EPIC03 Eggmuhl French Light Infantry at 5,8 (was Line); EPIC14 Heilsberg French Guard Horse Artillery at 19,11 (was Guard Foot Artillery); EPIC16 Medellin French Heavy Cavalry at 3,8 (was Light Cavalry); EPIC19 Toulouse Portuguese Foot Artillery at 16,1 (was Spanish) and Field Works added at 11,6 (NW NE E); GB04 Talavera British Light Infantry at 13,1 (was Line); leader names EPIC20 Jürgass (was Jügass), GB08 Möckern Lagrange and Olsufyev (were Legrange and Olsuvier), EPIC10 Möckern Olsufiev spelled Olsufyev too"/>
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a08 #48 Combat Tables (2026): Note 5 now reads Rifle Light, Grenzer, Cossack, and militia type units do not hit on sabers in melee except vs a lone leader (Cossack added; a 5th-printing miss); no errata note added"/>
-            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="4.0.7 release: 4.0.7a08 as tested; 2026 charts (#32), leader art (#45), Sand Quarry 2016 page (#33), Leaders of Honor (#36), welcome message, set-up corrections, Combat Tables Note 5 Cossacks (#48), set-ups carry no player roster (#49)"/>
+            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a09 Set-ups checked against the GMT Battle Notes (#47; new games only): GB07 Salamanca British Center 4 Command / 5 Tactician (were 3 / 4); GB09 Orthez 17 Victory Banners (was 18), French 4 Command Cards and no Napoleon (were 6, Napoleon on); GB04 Talavera 17 Victory Banners (was 16); GB08 Mockern: Allied Left 2 Mother Russia dice and no Iron Will, Center and Right 2 Iron Will (the scenario sheet misprint, per the C&amp;C.net FAQ; the module had Mother Russia 6 / 2)"/>
+            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a10 #21 GG03 Waterloo (Epic): the sentence The Prussians can retreat toward the right of the map if they want removed from the scenario notes, as on commandsandcolors.net"/>
+            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a11 Terrain charts: the Hill Line of Sight Diagrams and Field Works Diagrams tabs are replaced by one Field Works &amp; Line of Sight Illustrations tab (Field Works facing diagram v2 on top, then Plateau and Same Hill and Artillery Firing Over); images HillLoSPA.jpg and FieldWorksPA.jpg replaced by FieldWorksLoSPA.jpg"/>
+            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="4.0.7 release: 4.0.7a11 as tested; 2026 charts (#32), leader art (#45), Sand Quarry 2016 page (#33), Leaders of Honor (#36), welcome message, set-up corrections, Combat Tables Note 5 Cossacks (#48), set-ups carry no player roster (#49); set-ups matched to the Battle Notes (#47), GG03 Waterloo note (#21), combined Field Works &amp; Line of Sight chart"/>
         </VASSAL.build.module.folder.ModuleSubFolder>
     </VASSAL.build.module.folder.ModuleSubFolder>
     <VASSAL.build.module.Documentation>
@@ -1515,35 +1518,10 @@
                         <VASSAL.build.module.map.HighlightLastMoved color="255,0,0" enabled="true" thickness="2"/>
                     </VASSAL.build.widget.WidgetMap>
                 </VASSAL.build.widget.MapWidget>
-                <VASSAL.build.widget.MapWidget entryName="Hill Line of Sight Diagrams">
-                    <VASSAL.build.widget.WidgetMap allowMultiple="false" backgroundcolor="255,255,255" buttonName="Map" changeFormat="" color="0,0,0" createFormat="" edgeHeight="0" edgeWidth="0" hideKey="" hotkey="" icon="/images/map.gif" launch="false" mapName="HillLoSPA" markMoved="Never" markUnmovedHotkey="" markUnmovedIcon="" markUnmovedReport="" markUnmovedText="" markUnmovedTooltip="Mark all pieces on this map as not moved" moveKey="58115,0,moveChart" moveToFormat="" moveWithinFormat="" onlyReportChangedLocation="false" showKey="" thickness="3">
+                <VASSAL.build.widget.MapWidget entryName="Field Works &amp; Line of Sight Illustrations">
+                    <VASSAL.build.widget.WidgetMap allowMultiple="false" backgroundcolor="255,255,255" buttonName="Map" changeFormat="" color="0,0,0" createFormat="" edgeHeight="0" edgeWidth="0" hideKey="" hotkey="" icon="/images/map.gif" launch="false" mapName="FieldWorksLoSPA" markMoved="Never" markUnmovedHotkey="" markUnmovedIcon="" markUnmovedReport="" markUnmovedText="" markUnmovedTooltip="Mark all pieces on this map as not moved" moveKey="58115,0,moveChart" moveToFormat="" moveWithinFormat="" onlyReportChangedLocation="false" showKey="" thickness="3">
                         <VASSAL.build.module.map.BoardPicker addColumnText="Add column" addRowText="Add row" boardPrompt="Select board" slotHeight="125" slotScale="0.2" slotWidth="350" title="Choose Boards">
-                            <VASSAL.build.module.map.boardPicker.Board image="HillLoSPA.jpg" name="HillLoSPA" reversible="false"/>
-                        </VASSAL.build.module.map.BoardPicker>
-                        <VASSAL.build.module.map.StackMetrics bottom="40,0" disabled="false" down="37,0" exSepX="6" exSepY="18" top="38,0" unexSepX="2" unexSepY="4" up="39,0"/>
-                        <VASSAL.build.module.map.ForwardToKeyBuffer/>
-                        <VASSAL.build.module.map.Scroller/>
-                        <VASSAL.build.module.map.ForwardToChatter/>
-                        <VASSAL.build.module.map.MenuDisplayer/>
-                        <VASSAL.build.module.map.MapCenterer/>
-                        <VASSAL.build.module.map.StackExpander/>
-                        <VASSAL.build.module.map.PieceMover/>
-                        <VASSAL.build.module.map.KeyBufferer/>
-                        <VASSAL.build.module.map.ImageSaver buttonText="" canDisable="false" hideWhenDisabled="false" hotkey="" icon="/images/camera.gif" propertyGate="" tooltip="Save map as PNG image"/>
-                        <VASSAL.build.module.map.CounterDetailViewer bgColor="" borderColor="0,0,0" borderInnerThickness="2" borderThickness="2" borderWidth="0" centerAll="false" centerPiecesVertically="false" centerText="false" combineCounterSummary="false" counterReportFormat="" delay="700" description="" display="from top-most layer only" emptyHexReportForma="$LocationName$" enableHTML="false" extraTextPadding="0" fgColor="0,0,0" fontSize="9" graphicsZoom="1.0" hotkey="32,130" layerList="" minDisplayPieces="2" onlyShowFirstSummary="false" propertyFilter="" showDeck="false" showDeckDepth="1" showDeckMasked="false" showMoveSelectde="false" showNoStack="false" showNonMovable="false" showOnlyTopOfStack="false" showOverlap="false" showTerrainBeneath="never" showTerrainHeight="150" showTerrainSnappy="true" showTerrainText="$LocationName$" showTerrainWidth="150" showTerrainZoom="1.0" showgraph="true" showgraphsingle="false" showtext="false" showtextsingle="false" stopAfterShowing="false" stretchWidthPieces="false" stretchWidthSummary="false" summaryReportFormat="$LocationName$" unrotatePieces="false" version="4" verticalBottomText="10" verticalOffset="0" verticalTopText="5" zoomlevel="1.0"/>
-                        <VASSAL.build.module.map.Flare circleColor="255,0,0" circleScale="true" circleSize="100" flareKey="keyAlt" flareName="Map Flare" flarePulses="6" flarePulsesPerSec="3" reportFormat=""/>
-                        <VASSAL.build.module.map.Zoomer inButtonText="" inIconName="/images/zoomIn.gif" inTooltip="Zoom in" outButtonText="" outIconName="/images/zoomOut.gif" outTooltip="Zoom out" pickButtonText="" pickIconName="/images/zoom.png" pickTooltip="Select Zoom" zoomInKey="" zoomLevels="0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3" zoomOutKey="" zoomPickKey="" zoomStart="6"/>
-                        <VASSAL.build.module.properties.GlobalProperties>
-                            <VASSAL.build.module.properties.GlobalProperty description="" initialValue="false" isNumeric="false" max="null" min="null" name="allowCards" wrap="false"/>
-                        </VASSAL.build.module.properties.GlobalProperties>
-                        <VASSAL.build.module.map.SelectionHighlighters/>
-                        <VASSAL.build.module.map.HighlightLastMoved color="255,0,0" enabled="true" thickness="2"/>
-                    </VASSAL.build.widget.WidgetMap>
-                </VASSAL.build.widget.MapWidget>
-                <VASSAL.build.widget.MapWidget entryName="Field Works Diagrams">
-                    <VASSAL.build.widget.WidgetMap allowMultiple="false" backgroundcolor="255,255,255" buttonName="Map" changeFormat="" color="0,0,0" createFormat="" edgeHeight="0" edgeWidth="0" hideKey="" hotkey="" icon="/images/map.gif" launch="false" mapName="FieldWorksPA" markMoved="Never" markUnmovedHotkey="" markUnmovedIcon="" markUnmovedReport="" markUnmovedText="" markUnmovedTooltip="Mark all pieces on this map as not moved" moveKey="58115,0,moveChart" moveToFormat="" moveWithinFormat="" onlyReportChangedLocation="false" showKey="" thickness="3">
-                        <VASSAL.build.module.map.BoardPicker addColumnText="Add column" addRowText="Add row" boardPrompt="Select board" slotHeight="125" slotScale="0.2" slotWidth="350" title="Choose Boards">
-                            <VASSAL.build.module.map.boardPicker.Board image="FieldWorksPA.jpg" name="FieldWorksPA" reversible="false"/>
+                            <VASSAL.build.module.map.boardPicker.Board image="FieldWorksLoSPA.jpg" name="FieldWorksLoSPA" reversible="false"/>
                         </VASSAL.build.module.map.BoardPicker>
                         <VASSAL.build.module.map.StackMetrics bottom="40,0" disabled="false" down="37,0" exSepX="6" exSepY="18" top="38,0" unexSepX="2" unexSepY="4" up="39,0"/>
                         <VASSAL.build.module.map.ForwardToKeyBuffer/>
