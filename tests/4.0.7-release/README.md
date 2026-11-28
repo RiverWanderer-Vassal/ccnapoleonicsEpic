@@ -31,3 +31,4 @@ EPIC10 Möckern keeps the Tower at 5,7 and EPIC22 Wavre keeps Hobe: both were al
 1. File > New Game > EPIC19 Toulouse: Field Works at 11,6 on the three sides NW, NE and E.
 2. File > New Game > GB04 Talavera: the British unit at 13,1 is Light Infantry.
 3. Player Aids: the 2026 Army Reference Cards, Combat Tables and Terrain charts (4.0.7 charts, #32).
+4. Player Aids > Combat Tables: Note 5 reads "Rifle Light, Grenzer, Cossack, and militia type units do not hit on sabers in melee except vs a lone leader." in two lines, with Note 4 above and Note 6 below unchanged (#48).
