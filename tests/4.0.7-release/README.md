@@ -48,3 +48,5 @@ Checked headless (Vassal 3.7.30, module built from the rebuilt `dist/`): the mod
 By hand: Charts > Reference Sheet > Terrain shows page 1, page 2 and Field Works & Line of Sight Illustrations (the old two diagram tabs are gone); new GB08 Möckern game gives the Allied Left 2 Mother Russia dice.
 
 a12: the chart title is set in TeX Gyre Bonum Bold (31.75 px, matching the other chart titles); Leaders of Honor Olsufiev respelled Olsufyev (piece name and slot name; the portrait file name is unchanged). Rebuilt module checksum 13426503; loads as 4.0.7 headless and the Möckern save reads Mother Russia Left 2.
+
+a13: Spanish, Spanish Late War and Portuguese Army Reference Cards: Blocks per Unit redrawn in one column (as the French and British 2026 cards). Images Spanish-PortuguesePA.jpg, Spanish-PortuguesePA-LWV.jpg, PortuguesePA.jpg. Rebuilt module checksum 92f3742f. By hand: Charts > Army Reference Cards > Spanish (and Late War variant) and Portuguese: Line, Light, Grenadier and Militia blocks in one column; Spanish Light Infantry two across the top then three.
