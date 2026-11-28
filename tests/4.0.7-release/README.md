@@ -46,3 +46,5 @@ EPIC10 Möckern keeps the Tower at 5,7 and EPIC22 Wavre keeps Hobe: both were al
 Checked headless (Vassal 3.7.30, module built from the rebuilt `dist/`): the module loads as 4.0.7; the five saves load; the global properties read as above (Salamanca centre 4/5, Orthez 17 banners / 4 cards / Napoleon false, Talavera 17, Möckern MR Left 2 and IW Left none). The only chat message is the existing Bad Data line for the "Set Name for side" key.
 
 By hand: Charts > Reference Sheet > Terrain shows page 1, page 2 and Field Works & Line of Sight Illustrations (the old two diagram tabs are gone); new GB08 Möckern game gives the Allied Left 2 Mother Russia dice.
+
+a12: the chart title is set in TeX Gyre Bonum Bold (31.75 px, matching the other chart titles); Leaders of Honor Olsufiev respelled Olsufyev (piece name and slot name; the portrait file name is unchanged). Rebuilt module checksum 13426503; loads as 4.0.7 headless and the Möckern save reads Mother Russia Left 2.
