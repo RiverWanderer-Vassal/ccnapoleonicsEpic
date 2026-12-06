@@ -53,3 +53,7 @@ a13: Spanish, Spanish Late War and Portuguese Army Reference Cards: Blocks per U
 
 ## Initiative Roll chart (a14)
 - Player Aids › Special Rules › Epic & Grand Battles Rules: scroll to the end. The Initiative Roll box shows the five CCN die faces (infantry blue, cavalry yellow, artillery red, flag and saber white on black) and, under it, two white ? tiles for "Two of the same symbol". The rest of the chart is unchanged.
+
+## Special Rules chart size and Orthez (a14)
+- Player Aids › Special Rules (all tabs, and Grand Battles 1st/2nd Edition): each chart opens at the same size as the Army Reference Cards, with zoom buttons; no horizontal scrollbar in the Charts window.
+- GB09 Orthez: new game. Scenario Options French Command Cards 4, Napoleon off; the French commander on the board shows 4 and the Allies 6. GB07 Salamanca: British Center corps shows 4.
