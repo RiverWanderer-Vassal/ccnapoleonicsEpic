@@ -76,7 +76,10 @@
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a10 #21 GG03 Waterloo (Epic): the sentence The Prussians can retreat toward the right of the map if they want removed from the scenario notes, as on commandsandcolors.net"/>
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a11 Terrain charts: the Hill Line of Sight Diagrams and Field Works Diagrams tabs are replaced by one Field Works &amp; Line of Sight Illustrations tab (Field Works facing diagram v2 on top, then Plateau and Same Hill and Artillery Firing Over); images HillLoSPA.jpg and FieldWorksPA.jpg replaced by FieldWorksLoSPA.jpg"/>
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a12 Field Works &amp; Line of Sight Illustrations title set in TeX Gyre Bonum Bold like the other charts; Leaders of Honor: Olsufiev respelled Olsufyev"/>
-            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="4.0.7 release: 4.0.7a12 as tested; 2026 charts (#32), leader art (#45), Sand Quarry 2016 page (#33), Leaders of Honor (#36), welcome message, set-up corrections, Combat Tables Note 5 Cossacks (#48), set-ups carry no player roster (#49); set-ups matched to the Battle Notes (#47), GG03 Waterloo note (#21), combined Field Works &amp; Line of Sight chart; Leaders of Honor Olsufyev"/>
+            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a13 Spanish, Spanish Late War and Portuguese Army Reference Cards: Blocks per Unit redrawn in a single column like the French, British and other 2026 cards (the 5-block Spanish Light Infantry as two across the top, then three)"/>
+            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a14 Special Rules charts (Victory Banner Objectives; Garrisons, Grand Battery &amp; Leaders; National Rules &amp; Iconic Commanders; Epic &amp; Grand Battles Rules; Grand Battles 1st and 2nd Edition) now open at the same zoom as the Army Reference Cards (90%), with the zoom buttons, so they fit the Charts window with no sideways scroll; no wording changed"/>
+            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a14 Epic &amp; Grand Battles Rules chart: Initiative Roll uses the CCN die faces (infantry, cavalry, artillery, flag, saber) and shows two of the same symbol as two white ? on black; no wording changed"/>
+            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="4.0.7 release: 4.0.7a14 as tested; 2026 charts (#32), leader art (#45), Sand Quarry 2016 page (#33), Leaders of Honor (#36), welcome message, set-up corrections, Combat Tables Note 5 Cossacks (#48), set-ups carry no player roster (#49); set-ups matched to the Battle Notes (#47), GG03 Waterloo note (#21), combined Field Works &amp; Line of Sight chart; Leaders of Honor Olsufyev; Spanish and Portuguese block layouts"/>
         </VASSAL.build.module.folder.ModuleSubFolder>
     </VASSAL.build.module.folder.ModuleSubFolder>
     <VASSAL.build.module.Documentation>
@@ -1883,26 +1886,158 @@
                 </VASSAL.build.widget.MapWidget>
             </VASSAL.build.widget.TabWidget>
             <VASSAL.build.widget.TabWidget entryName="Special Rules">
-                <VASSAL.build.widget.PanelWidget entryName="Victory Banner Objectives" fixed="false" nColumns="3" scale="1.0" vert="false">
-                    <VASSAL.build.widget.Chart chartName="Victory Banner Objectives" fileName="VictoryBanner.jpg"/>
-                </VASSAL.build.widget.PanelWidget>
-                <VASSAL.build.widget.PanelWidget entryName="Garrisons, Grand Battery &amp; Leaders" fixed="false" nColumns="3" scale="1.0" vert="false">
-                    <VASSAL.build.widget.Chart chartName="Garrisons, Grand Battery &amp; Leaders" fileName="SpecialRules2.jpg"/>
-                </VASSAL.build.widget.PanelWidget>
-                <VASSAL.build.widget.PanelWidget entryName="National Rules &amp; Iconic Commanders" fixed="false" nColumns="3" scale="1.0" vert="false">
-                    <VASSAL.build.widget.Chart chartName="National Rules &amp; Iconic Commanders" fileName="SpecialRules.jpg"/>
-                </VASSAL.build.widget.PanelWidget>
+                <VASSAL.build.widget.MapWidget description="" entryName="Victory Banner Objectives">
+                        <VASSAL.build.widget.WidgetMap allowMultiple="false" backgroundcolor="255,255,255" buttonName="Map" changeFormat="" color="0,0,0" createFormat="" edgeHeight="0" edgeWidth="0" hideKey="" hotkey="" icon="/images/map.gif" launch="false" mapName="VictoryBannerSR" markMoved="Never" markUnmovedHotkey="" markUnmovedIcon="" markUnmovedReport="" markUnmovedText="" markUnmovedTooltip="Mark all pieces on this map as not moved" moveKey="58115,0,moveChart" moveToFormat="" moveWithinFormat="" onlyReportChangedLocation="false" showKey="" thickness="3">
+                            <VASSAL.build.module.map.BoardPicker addColumnText="Add column" addRowText="Add row" boardPrompt="Select board" slotHeight="125" slotScale="0.2" slotWidth="350" title="Choose Boards">
+                                <VASSAL.build.module.map.boardPicker.Board image="VictoryBanner.jpg" name="VictoryBannerSR" reversible="false"/>
+                            </VASSAL.build.module.map.BoardPicker>
+                            <VASSAL.build.module.map.StackMetrics bottom="40,0" disabled="false" down="37,0" exSepX="6" exSepY="18" top="38,0" unexSepX="2" unexSepY="4" up="39,0"/>
+                            <VASSAL.build.module.map.ForwardToKeyBuffer/>
+                            <VASSAL.build.module.map.Scroller/>
+                            <VASSAL.build.module.map.ForwardToChatter/>
+                            <VASSAL.build.module.map.MenuDisplayer/>
+                            <VASSAL.build.module.map.MapCenterer/>
+                            <VASSAL.build.module.map.StackExpander/>
+                            <VASSAL.build.module.map.PieceMover/>
+                            <VASSAL.build.module.map.KeyBufferer/>
+                            <VASSAL.build.module.map.ImageSaver buttonText="" canDisable="false" hideWhenDisabled="false" hotkey="" icon="/images/camera.gif" propertyGate="" tooltip="Save map as PNG image"/>
+                            <VASSAL.build.module.map.CounterDetailViewer bgColor="" borderColor="0,0,0" borderInnerThickness="2" borderThickness="2" borderWidth="0" centerAll="false" centerPiecesVertically="false" centerText="false" combineCounterSummary="false" counterReportFormat="" delay="700" description="" display="from top-most layer only" emptyHexReportForma="$LocationName$" enableHTML="false" extraTextPadding="0" fgColor="0,0,0" fontSize="9" graphicsZoom="1.0" hotkey="32,130" layerList="" minDisplayPieces="2" onlyShowFirstSummary="false" propertyFilter="" showDeck="false" showDeckDepth="1" showDeckMasked="false" showMoveSelectde="false" showNoStack="false" showNonMovable="false" showOnlyTopOfStack="false" showOverlap="false" showTerrainBeneath="never" showTerrainHeight="150" showTerrainSnappy="true" showTerrainText="$LocationName$" showTerrainWidth="150" showTerrainZoom="1.0" showgraph="true" showgraphsingle="false" showtext="false" showtextsingle="false" stopAfterShowing="false" stretchWidthPieces="false" stretchWidthSummary="false" summaryReportFormat="$LocationName$" unrotatePieces="false" version="4" verticalBottomText="10" verticalOffset="0" verticalTopText="5" zoomlevel="1.0"/>
+                            <VASSAL.build.module.map.Flare circleColor="255,0,0" circleScale="true" circleSize="100" flareKey="keyAlt" flareName="Map Flare" flarePulses="6" flarePulsesPerSec="3" reportFormat=""/>
+                            <VASSAL.build.module.map.Zoomer inButtonText="" inIconName="/images/zoomIn.gif" inTooltip="Zoom in" outButtonText="" outIconName="/images/zoomOut.gif" outTooltip="Zoom out" pickButtonText="" pickIconName="/images/zoom.png" pickTooltip="Select Zoom" zoomInKey="" zoomLevels="0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3" zoomOutKey="" zoomPickKey="" zoomStart="6"/>
+                            <VASSAL.build.module.properties.GlobalProperties>
+                                <VASSAL.build.module.properties.GlobalProperty description="" initialValue="false" isNumeric="false" max="null" min="null" name="allowCards" wrap="false"/>
+                            </VASSAL.build.module.properties.GlobalProperties>
+                            <VASSAL.build.module.map.SelectionHighlighters/>
+                            <VASSAL.build.module.map.HighlightLastMoved color="255,0,0" enabled="true" thickness="2"/>
+                        </VASSAL.build.widget.WidgetMap>
+                    </VASSAL.build.widget.MapWidget>
+                <VASSAL.build.widget.MapWidget description="" entryName="Garrisons, Grand Battery &amp; Leaders">
+                        <VASSAL.build.widget.WidgetMap allowMultiple="false" backgroundcolor="255,255,255" buttonName="Map" changeFormat="" color="0,0,0" createFormat="" edgeHeight="0" edgeWidth="0" hideKey="" hotkey="" icon="/images/map.gif" launch="false" mapName="SpecialRules2SR" markMoved="Never" markUnmovedHotkey="" markUnmovedIcon="" markUnmovedReport="" markUnmovedText="" markUnmovedTooltip="Mark all pieces on this map as not moved" moveKey="58115,0,moveChart" moveToFormat="" moveWithinFormat="" onlyReportChangedLocation="false" showKey="" thickness="3">
+                            <VASSAL.build.module.map.BoardPicker addColumnText="Add column" addRowText="Add row" boardPrompt="Select board" slotHeight="125" slotScale="0.2" slotWidth="350" title="Choose Boards">
+                                <VASSAL.build.module.map.boardPicker.Board image="SpecialRules2.jpg" name="SpecialRules2SR" reversible="false"/>
+                            </VASSAL.build.module.map.BoardPicker>
+                            <VASSAL.build.module.map.StackMetrics bottom="40,0" disabled="false" down="37,0" exSepX="6" exSepY="18" top="38,0" unexSepX="2" unexSepY="4" up="39,0"/>
+                            <VASSAL.build.module.map.ForwardToKeyBuffer/>
+                            <VASSAL.build.module.map.Scroller/>
+                            <VASSAL.build.module.map.ForwardToChatter/>
+                            <VASSAL.build.module.map.MenuDisplayer/>
+                            <VASSAL.build.module.map.MapCenterer/>
+                            <VASSAL.build.module.map.StackExpander/>
+                            <VASSAL.build.module.map.PieceMover/>
+                            <VASSAL.build.module.map.KeyBufferer/>
+                            <VASSAL.build.module.map.ImageSaver buttonText="" canDisable="false" hideWhenDisabled="false" hotkey="" icon="/images/camera.gif" propertyGate="" tooltip="Save map as PNG image"/>
+                            <VASSAL.build.module.map.CounterDetailViewer bgColor="" borderColor="0,0,0" borderInnerThickness="2" borderThickness="2" borderWidth="0" centerAll="false" centerPiecesVertically="false" centerText="false" combineCounterSummary="false" counterReportFormat="" delay="700" description="" display="from top-most layer only" emptyHexReportForma="$LocationName$" enableHTML="false" extraTextPadding="0" fgColor="0,0,0" fontSize="9" graphicsZoom="1.0" hotkey="32,130" layerList="" minDisplayPieces="2" onlyShowFirstSummary="false" propertyFilter="" showDeck="false" showDeckDepth="1" showDeckMasked="false" showMoveSelectde="false" showNoStack="false" showNonMovable="false" showOnlyTopOfStack="false" showOverlap="false" showTerrainBeneath="never" showTerrainHeight="150" showTerrainSnappy="true" showTerrainText="$LocationName$" showTerrainWidth="150" showTerrainZoom="1.0" showgraph="true" showgraphsingle="false" showtext="false" showtextsingle="false" stopAfterShowing="false" stretchWidthPieces="false" stretchWidthSummary="false" summaryReportFormat="$LocationName$" unrotatePieces="false" version="4" verticalBottomText="10" verticalOffset="0" verticalTopText="5" zoomlevel="1.0"/>
+                            <VASSAL.build.module.map.Flare circleColor="255,0,0" circleScale="true" circleSize="100" flareKey="keyAlt" flareName="Map Flare" flarePulses="6" flarePulsesPerSec="3" reportFormat=""/>
+                            <VASSAL.build.module.map.Zoomer inButtonText="" inIconName="/images/zoomIn.gif" inTooltip="Zoom in" outButtonText="" outIconName="/images/zoomOut.gif" outTooltip="Zoom out" pickButtonText="" pickIconName="/images/zoom.png" pickTooltip="Select Zoom" zoomInKey="" zoomLevels="0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3" zoomOutKey="" zoomPickKey="" zoomStart="6"/>
+                            <VASSAL.build.module.properties.GlobalProperties>
+                                <VASSAL.build.module.properties.GlobalProperty description="" initialValue="false" isNumeric="false" max="null" min="null" name="allowCards" wrap="false"/>
+                            </VASSAL.build.module.properties.GlobalProperties>
+                            <VASSAL.build.module.map.SelectionHighlighters/>
+                            <VASSAL.build.module.map.HighlightLastMoved color="255,0,0" enabled="true" thickness="2"/>
+                        </VASSAL.build.widget.WidgetMap>
+                    </VASSAL.build.widget.MapWidget>
+                <VASSAL.build.widget.MapWidget description="" entryName="National Rules &amp; Iconic Commanders">
+                        <VASSAL.build.widget.WidgetMap allowMultiple="false" backgroundcolor="255,255,255" buttonName="Map" changeFormat="" color="0,0,0" createFormat="" edgeHeight="0" edgeWidth="0" hideKey="" hotkey="" icon="/images/map.gif" launch="false" mapName="SpecialRulesSR" markMoved="Never" markUnmovedHotkey="" markUnmovedIcon="" markUnmovedReport="" markUnmovedText="" markUnmovedTooltip="Mark all pieces on this map as not moved" moveKey="58115,0,moveChart" moveToFormat="" moveWithinFormat="" onlyReportChangedLocation="false" showKey="" thickness="3">
+                            <VASSAL.build.module.map.BoardPicker addColumnText="Add column" addRowText="Add row" boardPrompt="Select board" slotHeight="125" slotScale="0.2" slotWidth="350" title="Choose Boards">
+                                <VASSAL.build.module.map.boardPicker.Board image="SpecialRules.jpg" name="SpecialRulesSR" reversible="false"/>
+                            </VASSAL.build.module.map.BoardPicker>
+                            <VASSAL.build.module.map.StackMetrics bottom="40,0" disabled="false" down="37,0" exSepX="6" exSepY="18" top="38,0" unexSepX="2" unexSepY="4" up="39,0"/>
+                            <VASSAL.build.module.map.ForwardToKeyBuffer/>
+                            <VASSAL.build.module.map.Scroller/>
+                            <VASSAL.build.module.map.ForwardToChatter/>
+                            <VASSAL.build.module.map.MenuDisplayer/>
+                            <VASSAL.build.module.map.MapCenterer/>
+                            <VASSAL.build.module.map.StackExpander/>
+                            <VASSAL.build.module.map.PieceMover/>
+                            <VASSAL.build.module.map.KeyBufferer/>
+                            <VASSAL.build.module.map.ImageSaver buttonText="" canDisable="false" hideWhenDisabled="false" hotkey="" icon="/images/camera.gif" propertyGate="" tooltip="Save map as PNG image"/>
+                            <VASSAL.build.module.map.CounterDetailViewer bgColor="" borderColor="0,0,0" borderInnerThickness="2" borderThickness="2" borderWidth="0" centerAll="false" centerPiecesVertically="false" centerText="false" combineCounterSummary="false" counterReportFormat="" delay="700" description="" display="from top-most layer only" emptyHexReportForma="$LocationName$" enableHTML="false" extraTextPadding="0" fgColor="0,0,0" fontSize="9" graphicsZoom="1.0" hotkey="32,130" layerList="" minDisplayPieces="2" onlyShowFirstSummary="false" propertyFilter="" showDeck="false" showDeckDepth="1" showDeckMasked="false" showMoveSelectde="false" showNoStack="false" showNonMovable="false" showOnlyTopOfStack="false" showOverlap="false" showTerrainBeneath="never" showTerrainHeight="150" showTerrainSnappy="true" showTerrainText="$LocationName$" showTerrainWidth="150" showTerrainZoom="1.0" showgraph="true" showgraphsingle="false" showtext="false" showtextsingle="false" stopAfterShowing="false" stretchWidthPieces="false" stretchWidthSummary="false" summaryReportFormat="$LocationName$" unrotatePieces="false" version="4" verticalBottomText="10" verticalOffset="0" verticalTopText="5" zoomlevel="1.0"/>
+                            <VASSAL.build.module.map.Flare circleColor="255,0,0" circleScale="true" circleSize="100" flareKey="keyAlt" flareName="Map Flare" flarePulses="6" flarePulsesPerSec="3" reportFormat=""/>
+                            <VASSAL.build.module.map.Zoomer inButtonText="" inIconName="/images/zoomIn.gif" inTooltip="Zoom in" outButtonText="" outIconName="/images/zoomOut.gif" outTooltip="Zoom out" pickButtonText="" pickIconName="/images/zoom.png" pickTooltip="Select Zoom" zoomInKey="" zoomLevels="0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3" zoomOutKey="" zoomPickKey="" zoomStart="6"/>
+                            <VASSAL.build.module.properties.GlobalProperties>
+                                <VASSAL.build.module.properties.GlobalProperty description="" initialValue="false" isNumeric="false" max="null" min="null" name="allowCards" wrap="false"/>
+                            </VASSAL.build.module.properties.GlobalProperties>
+                            <VASSAL.build.module.map.SelectionHighlighters/>
+                            <VASSAL.build.module.map.HighlightLastMoved color="255,0,0" enabled="true" thickness="2"/>
+                        </VASSAL.build.widget.WidgetMap>
+                    </VASSAL.build.widget.MapWidget>
                 <VASSAL.build.widget.TabWidget entryName="Epic &amp; Grand Battles Rules">
-                    <VASSAL.build.widget.PanelWidget entryName="EPIC" fixed="false" nColumns="3" scale="1.0" vert="false">
-                        <VASSAL.build.widget.Chart chartName="EPIC" fileName="EpicSpecial.jpg"/>
-                    </VASSAL.build.widget.PanelWidget>
+                    <VASSAL.build.widget.MapWidget description="" entryName="EPIC">
+                        <VASSAL.build.widget.WidgetMap allowMultiple="false" backgroundcolor="255,255,255" buttonName="Map" changeFormat="" color="0,0,0" createFormat="" edgeHeight="0" edgeWidth="0" hideKey="" hotkey="" icon="/images/map.gif" launch="false" mapName="EpicSpecialSR" markMoved="Never" markUnmovedHotkey="" markUnmovedIcon="" markUnmovedReport="" markUnmovedText="" markUnmovedTooltip="Mark all pieces on this map as not moved" moveKey="58115,0,moveChart" moveToFormat="" moveWithinFormat="" onlyReportChangedLocation="false" showKey="" thickness="3">
+                            <VASSAL.build.module.map.BoardPicker addColumnText="Add column" addRowText="Add row" boardPrompt="Select board" slotHeight="125" slotScale="0.2" slotWidth="350" title="Choose Boards">
+                                <VASSAL.build.module.map.boardPicker.Board image="EpicSpecial.jpg" name="EpicSpecialSR" reversible="false"/>
+                            </VASSAL.build.module.map.BoardPicker>
+                            <VASSAL.build.module.map.StackMetrics bottom="40,0" disabled="false" down="37,0" exSepX="6" exSepY="18" top="38,0" unexSepX="2" unexSepY="4" up="39,0"/>
+                            <VASSAL.build.module.map.ForwardToKeyBuffer/>
+                            <VASSAL.build.module.map.Scroller/>
+                            <VASSAL.build.module.map.ForwardToChatter/>
+                            <VASSAL.build.module.map.MenuDisplayer/>
+                            <VASSAL.build.module.map.MapCenterer/>
+                            <VASSAL.build.module.map.StackExpander/>
+                            <VASSAL.build.module.map.PieceMover/>
+                            <VASSAL.build.module.map.KeyBufferer/>
+                            <VASSAL.build.module.map.ImageSaver buttonText="" canDisable="false" hideWhenDisabled="false" hotkey="" icon="/images/camera.gif" propertyGate="" tooltip="Save map as PNG image"/>
+                            <VASSAL.build.module.map.CounterDetailViewer bgColor="" borderColor="0,0,0" borderInnerThickness="2" borderThickness="2" borderWidth="0" centerAll="false" centerPiecesVertically="false" centerText="false" combineCounterSummary="false" counterReportFormat="" delay="700" description="" display="from top-most layer only" emptyHexReportForma="$LocationName$" enableHTML="false" extraTextPadding="0" fgColor="0,0,0" fontSize="9" graphicsZoom="1.0" hotkey="32,130" layerList="" minDisplayPieces="2" onlyShowFirstSummary="false" propertyFilter="" showDeck="false" showDeckDepth="1" showDeckMasked="false" showMoveSelectde="false" showNoStack="false" showNonMovable="false" showOnlyTopOfStack="false" showOverlap="false" showTerrainBeneath="never" showTerrainHeight="150" showTerrainSnappy="true" showTerrainText="$LocationName$" showTerrainWidth="150" showTerrainZoom="1.0" showgraph="true" showgraphsingle="false" showtext="false" showtextsingle="false" stopAfterShowing="false" stretchWidthPieces="false" stretchWidthSummary="false" summaryReportFormat="$LocationName$" unrotatePieces="false" version="4" verticalBottomText="10" verticalOffset="0" verticalTopText="5" zoomlevel="1.0"/>
+                            <VASSAL.build.module.map.Flare circleColor="255,0,0" circleScale="true" circleSize="100" flareKey="keyAlt" flareName="Map Flare" flarePulses="6" flarePulsesPerSec="3" reportFormat=""/>
+                            <VASSAL.build.module.map.Zoomer inButtonText="" inIconName="/images/zoomIn.gif" inTooltip="Zoom in" outButtonText="" outIconName="/images/zoomOut.gif" outTooltip="Zoom out" pickButtonText="" pickIconName="/images/zoom.png" pickTooltip="Select Zoom" zoomInKey="" zoomLevels="0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3" zoomOutKey="" zoomPickKey="" zoomStart="6"/>
+                            <VASSAL.build.module.properties.GlobalProperties>
+                                <VASSAL.build.module.properties.GlobalProperty description="" initialValue="false" isNumeric="false" max="null" min="null" name="allowCards" wrap="false"/>
+                            </VASSAL.build.module.properties.GlobalProperties>
+                            <VASSAL.build.module.map.SelectionHighlighters/>
+                            <VASSAL.build.module.map.HighlightLastMoved color="255,0,0" enabled="true" thickness="2"/>
+                        </VASSAL.build.widget.WidgetMap>
+                    </VASSAL.build.widget.MapWidget>
                     <VASSAL.build.widget.TabWidget entryName="Grand Battles">
-                        <VASSAL.build.widget.PanelWidget entryName="1st Edition" fixed="false" nColumns="3" scale="1.0" vert="false">
-                            <VASSAL.build.widget.Chart chartName="1st Edition" fileName="GrandBattles1.jpg"/>
-                        </VASSAL.build.widget.PanelWidget>
-                        <VASSAL.build.widget.PanelWidget entryName="2nd Edition" fixed="false" nColumns="3" scale="1.0" vert="false">
-                            <VASSAL.build.widget.Chart chartName="2nd Edition" fileName="GrandBattles2.jpg"/>
-                        </VASSAL.build.widget.PanelWidget>
+                        <VASSAL.build.widget.MapWidget description="" entryName="1st Edition">
+                        <VASSAL.build.widget.WidgetMap allowMultiple="false" backgroundcolor="255,255,255" buttonName="Map" changeFormat="" color="0,0,0" createFormat="" edgeHeight="0" edgeWidth="0" hideKey="" hotkey="" icon="/images/map.gif" launch="false" mapName="GrandBattles1SR" markMoved="Never" markUnmovedHotkey="" markUnmovedIcon="" markUnmovedReport="" markUnmovedText="" markUnmovedTooltip="Mark all pieces on this map as not moved" moveKey="58115,0,moveChart" moveToFormat="" moveWithinFormat="" onlyReportChangedLocation="false" showKey="" thickness="3">
+                            <VASSAL.build.module.map.BoardPicker addColumnText="Add column" addRowText="Add row" boardPrompt="Select board" slotHeight="125" slotScale="0.2" slotWidth="350" title="Choose Boards">
+                                <VASSAL.build.module.map.boardPicker.Board image="GrandBattles1.jpg" name="GrandBattles1SR" reversible="false"/>
+                            </VASSAL.build.module.map.BoardPicker>
+                            <VASSAL.build.module.map.StackMetrics bottom="40,0" disabled="false" down="37,0" exSepX="6" exSepY="18" top="38,0" unexSepX="2" unexSepY="4" up="39,0"/>
+                            <VASSAL.build.module.map.ForwardToKeyBuffer/>
+                            <VASSAL.build.module.map.Scroller/>
+                            <VASSAL.build.module.map.ForwardToChatter/>
+                            <VASSAL.build.module.map.MenuDisplayer/>
+                            <VASSAL.build.module.map.MapCenterer/>
+                            <VASSAL.build.module.map.StackExpander/>
+                            <VASSAL.build.module.map.PieceMover/>
+                            <VASSAL.build.module.map.KeyBufferer/>
+                            <VASSAL.build.module.map.ImageSaver buttonText="" canDisable="false" hideWhenDisabled="false" hotkey="" icon="/images/camera.gif" propertyGate="" tooltip="Save map as PNG image"/>
+                            <VASSAL.build.module.map.CounterDetailViewer bgColor="" borderColor="0,0,0" borderInnerThickness="2" borderThickness="2" borderWidth="0" centerAll="false" centerPiecesVertically="false" centerText="false" combineCounterSummary="false" counterReportFormat="" delay="700" description="" display="from top-most layer only" emptyHexReportForma="$LocationName$" enableHTML="false" extraTextPadding="0" fgColor="0,0,0" fontSize="9" graphicsZoom="1.0" hotkey="32,130" layerList="" minDisplayPieces="2" onlyShowFirstSummary="false" propertyFilter="" showDeck="false" showDeckDepth="1" showDeckMasked="false" showMoveSelectde="false" showNoStack="false" showNonMovable="false" showOnlyTopOfStack="false" showOverlap="false" showTerrainBeneath="never" showTerrainHeight="150" showTerrainSnappy="true" showTerrainText="$LocationName$" showTerrainWidth="150" showTerrainZoom="1.0" showgraph="true" showgraphsingle="false" showtext="false" showtextsingle="false" stopAfterShowing="false" stretchWidthPieces="false" stretchWidthSummary="false" summaryReportFormat="$LocationName$" unrotatePieces="false" version="4" verticalBottomText="10" verticalOffset="0" verticalTopText="5" zoomlevel="1.0"/>
+                            <VASSAL.build.module.map.Flare circleColor="255,0,0" circleScale="true" circleSize="100" flareKey="keyAlt" flareName="Map Flare" flarePulses="6" flarePulsesPerSec="3" reportFormat=""/>
+                            <VASSAL.build.module.map.Zoomer inButtonText="" inIconName="/images/zoomIn.gif" inTooltip="Zoom in" outButtonText="" outIconName="/images/zoomOut.gif" outTooltip="Zoom out" pickButtonText="" pickIconName="/images/zoom.png" pickTooltip="Select Zoom" zoomInKey="" zoomLevels="0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3" zoomOutKey="" zoomPickKey="" zoomStart="6"/>
+                            <VASSAL.build.module.properties.GlobalProperties>
+                                <VASSAL.build.module.properties.GlobalProperty description="" initialValue="false" isNumeric="false" max="null" min="null" name="allowCards" wrap="false"/>
+                            </VASSAL.build.module.properties.GlobalProperties>
+                            <VASSAL.build.module.map.SelectionHighlighters/>
+                            <VASSAL.build.module.map.HighlightLastMoved color="255,0,0" enabled="true" thickness="2"/>
+                        </VASSAL.build.widget.WidgetMap>
+                    </VASSAL.build.widget.MapWidget>
+                        <VASSAL.build.widget.MapWidget description="" entryName="2nd Edition">
+                        <VASSAL.build.widget.WidgetMap allowMultiple="false" backgroundcolor="255,255,255" buttonName="Map" changeFormat="" color="0,0,0" createFormat="" edgeHeight="0" edgeWidth="0" hideKey="" hotkey="" icon="/images/map.gif" launch="false" mapName="GrandBattles2SR" markMoved="Never" markUnmovedHotkey="" markUnmovedIcon="" markUnmovedReport="" markUnmovedText="" markUnmovedTooltip="Mark all pieces on this map as not moved" moveKey="58115,0,moveChart" moveToFormat="" moveWithinFormat="" onlyReportChangedLocation="false" showKey="" thickness="3">
+                            <VASSAL.build.module.map.BoardPicker addColumnText="Add column" addRowText="Add row" boardPrompt="Select board" slotHeight="125" slotScale="0.2" slotWidth="350" title="Choose Boards">
+                                <VASSAL.build.module.map.boardPicker.Board image="GrandBattles2.jpg" name="GrandBattles2SR" reversible="false"/>
+                            </VASSAL.build.module.map.BoardPicker>
+                            <VASSAL.build.module.map.StackMetrics bottom="40,0" disabled="false" down="37,0" exSepX="6" exSepY="18" top="38,0" unexSepX="2" unexSepY="4" up="39,0"/>
+                            <VASSAL.build.module.map.ForwardToKeyBuffer/>
+                            <VASSAL.build.module.map.Scroller/>
+                            <VASSAL.build.module.map.ForwardToChatter/>
+                            <VASSAL.build.module.map.MenuDisplayer/>
+                            <VASSAL.build.module.map.MapCenterer/>
+                            <VASSAL.build.module.map.StackExpander/>
+                            <VASSAL.build.module.map.PieceMover/>
+                            <VASSAL.build.module.map.KeyBufferer/>
+                            <VASSAL.build.module.map.ImageSaver buttonText="" canDisable="false" hideWhenDisabled="false" hotkey="" icon="/images/camera.gif" propertyGate="" tooltip="Save map as PNG image"/>
+                            <VASSAL.build.module.map.CounterDetailViewer bgColor="" borderColor="0,0,0" borderInnerThickness="2" borderThickness="2" borderWidth="0" centerAll="false" centerPiecesVertically="false" centerText="false" combineCounterSummary="false" counterReportFormat="" delay="700" description="" display="from top-most layer only" emptyHexReportForma="$LocationName$" enableHTML="false" extraTextPadding="0" fgColor="0,0,0" fontSize="9" graphicsZoom="1.0" hotkey="32,130" layerList="" minDisplayPieces="2" onlyShowFirstSummary="false" propertyFilter="" showDeck="false" showDeckDepth="1" showDeckMasked="false" showMoveSelectde="false" showNoStack="false" showNonMovable="false" showOnlyTopOfStack="false" showOverlap="false" showTerrainBeneath="never" showTerrainHeight="150" showTerrainSnappy="true" showTerrainText="$LocationName$" showTerrainWidth="150" showTerrainZoom="1.0" showgraph="true" showgraphsingle="false" showtext="false" showtextsingle="false" stopAfterShowing="false" stretchWidthPieces="false" stretchWidthSummary="false" summaryReportFormat="$LocationName$" unrotatePieces="false" version="4" verticalBottomText="10" verticalOffset="0" verticalTopText="5" zoomlevel="1.0"/>
+                            <VASSAL.build.module.map.Flare circleColor="255,0,0" circleScale="true" circleSize="100" flareKey="keyAlt" flareName="Map Flare" flarePulses="6" flarePulsesPerSec="3" reportFormat=""/>
+                            <VASSAL.build.module.map.Zoomer inButtonText="" inIconName="/images/zoomIn.gif" inTooltip="Zoom in" outButtonText="" outIconName="/images/zoomOut.gif" outTooltip="Zoom out" pickButtonText="" pickIconName="/images/zoom.png" pickTooltip="Select Zoom" zoomInKey="" zoomLevels="0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3" zoomOutKey="" zoomPickKey="" zoomStart="6"/>
+                            <VASSAL.build.module.properties.GlobalProperties>
+                                <VASSAL.build.module.properties.GlobalProperty description="" initialValue="false" isNumeric="false" max="null" min="null" name="allowCards" wrap="false"/>
+                            </VASSAL.build.module.properties.GlobalProperties>
+                            <VASSAL.build.module.map.SelectionHighlighters/>
+                            <VASSAL.build.module.map.HighlightLastMoved color="255,0,0" enabled="true" thickness="2"/>
+                        </VASSAL.build.widget.WidgetMap>
+                    </VASSAL.build.widget.MapWidget>
                     </VASSAL.build.widget.TabWidget>
                 </VASSAL.build.widget.TabWidget>
             </VASSAL.build.widget.TabWidget>
