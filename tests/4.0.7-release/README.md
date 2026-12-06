@@ -50,3 +50,6 @@ By hand: Charts > Reference Sheet > Terrain shows page 1, page 2 and Field Works
 a12: the chart title is set in TeX Gyre Bonum Bold (31.75 px, matching the other chart titles); Leaders of Honor Olsufiev respelled Olsufyev (piece name and slot name; the portrait file name is unchanged). Rebuilt module checksum 13426503; loads as 4.0.7 headless and the Möckern save reads Mother Russia Left 2.
 
 a13: Spanish, Spanish Late War and Portuguese Army Reference Cards: Blocks per Unit redrawn in one column (as the French and British 2026 cards). Images Spanish-PortuguesePA.jpg, Spanish-PortuguesePA-LWV.jpg, PortuguesePA.jpg. Rebuilt module checksum 92f3742f. By hand: Charts > Army Reference Cards > Spanish (and Late War variant) and Portuguese: Line, Light, Grenadier and Militia blocks in one column; Spanish Light Infantry two across the top then three.
+
+## Initiative Roll chart (a14)
+- Player Aids › Special Rules › Epic & Grand Battles Rules: scroll to the end. The Initiative Roll box shows the five CCN die faces (infantry blue, cavalry yellow, artillery red, flag and saber white on black) and, under it, two white ? tiles for "Two of the same symbol". The rest of the chart is unchanged.
