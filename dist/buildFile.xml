@@ -82,7 +82,7 @@
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="4.0.7 release: 4.0.7a14 as tested; 2026 charts (#32), leader art (#45), Sand Quarry 2016 page (#33), Leaders of Honor (#36), welcome message, set-up corrections, Combat Tables Note 5 Cossacks (#48), set-ups carry no player roster (#49); set-ups matched to the Battle Notes (#47), GG03 Waterloo note (#21), combined Field Works &amp; Line of Sight chart; Leaders of Honor Olsufyev; Spanish and Portuguese block layouts"/>
         </VASSAL.build.module.folder.ModuleSubFolder>
         <VASSAL.build.module.folder.ModuleSubFolder desc="" name="4.0.8">
-            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="GB04 Talavera: the Victory Banner track now has 17 slots (4.0.7 raised the target to 17 but still drew 16 slots); the Allies' two start banners sit on the last two slots, as on the other Grand Battles tracks"/>
+            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="GB04 Talavera: the Victory Banner tracks of both sides now have 17 slots (4.0.7 raised the target to 17 but still drew 16 slots); the Allies' two start banners sit on the last two slots, as on the other Grand Battles tracks"/>
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="EPIC18 Dresden Day 2: the two flank terrain hexes missing since 4.0.5 are back (Hill on the left flank at 19,4 and Forest on the right flank at 20,9), as on the scenario sheet and in Dresden Day 1"/>
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="4.0.8 release: 4.0.8 = 4.0.7 plus the GB04 Talavera banner track and the EPIC18 Dresden Day 2 flank hexes"/>
         </VASSAL.build.module.folder.ModuleSubFolder>
