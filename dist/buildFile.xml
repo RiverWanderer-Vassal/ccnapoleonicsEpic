@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<VASSAL.build.GameModule ModuleOther1="&lt;br&gt;by Mark Benson from prior module by Michel Dippel&lt;br&gt;Core game images (c) GMT Games LLC." ModuleOther2="&lt;br&gt;See &lt;b&gt;Help &amp;gt; Module Hints &amp; Tips&lt;/b&gt; to get started " VassalVersion="3.7.30" description="Epic &amp; Grand Battles" name="Commands &amp; Colors: Napoleonics Epic &amp; Grand Battles" nextPieceSlotId="4610" version="4.0.9a1">
+<VASSAL.build.GameModule ModuleOther1="&lt;br&gt;by Mark Benson from prior module by Michel Dippel&lt;br&gt;Core game images (c) GMT Games LLC." ModuleOther2="&lt;br&gt;See &lt;b&gt;Help &amp;gt; Module Hints &amp; Tips&lt;/b&gt; to get started " VassalVersion="3.7.30" description="Epic &amp; Grand Battles" name="Commands &amp; Colors: Napoleonics Epic &amp; Grand Battles" nextPieceSlotId="4610" version="4.0.9">
     <VASSAL.build.module.BasicCommandEncoder/>
     <VASSAL.build.module.folder.ModuleSubFolder desc="Change entries by version; GitHub issues: github.com/RiverWanderer-Vassal/ccnapoleonicsEpic/issues" name="Change Log">
         <VASSAL.build.module.folder.ModuleSubFolder desc="" name="4.0.5">
@@ -89,6 +89,7 @@
         <VASSAL.build.module.folder.ModuleSubFolder desc="" name="4.0.9">
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a1 MD14 Waterloo: the Allied Left Corps no longer starts with 2 Iron Will; as the Battle Notes say, the only Iron Will are the 2 that arrive with Blücher (Battle Notes table: Left Iron Will 0)"/>
             <VASSAL.build.module.folder.ModuleSubFolder desc="" name="a1 GB08 Möckern: Battle Notes table corrected to Left Corps 2 Mother Russia, no Iron Will (scenario sheet misprint, C&amp;C.net Scenarios FAQ); the set-up already dealt it that way"/>
+            <VASSAL.build.module.folder.ModuleSubFolder desc="" name="4.0.9 release: 4.0.9 = 4.0.8 plus the MD14 Waterloo Iron Will and GB08 Möckern Battle Notes corrections (4.0.9a1 as tested)"/>
         </VASSAL.build.module.folder.ModuleSubFolder>
     </VASSAL.build.module.folder.ModuleSubFolder>
     <VASSAL.build.module.Documentation>
